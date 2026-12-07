@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.edge_tmp/
+_edge_profile/
+work/*.pkl
+inputs/
+private/
+ext/

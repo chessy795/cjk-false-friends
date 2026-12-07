@@ -1,0 +1,40 @@
+{
+  "title": "How much of spoken Japanese and Korean can a Chinese reader guess from the characters? Homograph meanings weighted by speech (code and data)",
+  "upload_type": "dataset",
+  "description": "<p>Code and derived data for the preprint.</p><p>Chinese readers meet thousands of Japanese and Korean words written with characters they know, but existing counts of how many of these words share their meaning are taken over dictionaries or written frequency lists, where each word counts once. This study weights the meaning relation of Japanese kanji words and Sino-Korean words that are written like a Chinese word (homographs) by how often they are spoken. It measures the character-based transparency of spoken vocabulary for a reader shown the characters, which is a different thing from listening comprehension. Four open dictionaries (JMdict, the Korean Basic Dictionary, CC-CEDICT, CC-Canto) give 44,142 homographs of a Mandarin word, and human-made YouTube captions (11.0 million Japanese and 32.5 million Korean tokens) give their spoken frequencies. Two model judges from different families (Claude Haiku 5.5, Gemini 4 Hydrogen High) labelled every word in the core that covers 90% of spoken homograph tokens and random samples of the rest, with dictionary glosses for both words. About half of Japanese homograph tokens (47%, or 38–57% between the judges' most and least favourable readings) carry only meanings the Chinese word has, 45% are partly right and 8% are false friends. For Japanese words of two or more kanji, about 90% of them Sino-Japanese (on'yomi), the shares are 74%, 21% and 5%, and for Korean read as hanja 77%, 15% and 8%. Speech moves the Japanese picture, with false friends falling from a quarter of dictionary types to 8% of tokens and partial matches rising from 14% to 45%, driven by frequent native words written with a single character, where the judges call far more words partly right than the experts do. Within each judge's labels, the 50 most frequent false friends carry 60–74% of Japanese and 82–92% of Korean false-friend tokens. Against the expert labels of JKVC 3.0 the judges reproduce the share of matching words but miss half or more of the expert false friends (three-way κ 0.25–0.40), so the Japanese false-friend shares are best read as lower bounds. In Korean, about a third of agreed false friends have a dictionary translation with the same characters, so error runs both ways. A check with Cantonese senses (CC-Canto) had too little signal to show any change beyond re-labelling noise. The lexicon, spoken counts, labels and code are released under open licences.</p><p>No caption or subtitle text is included. Code is MIT; the lexicon, labels and counts are CC BY-SA 4.0 (see LICENSE-DATA.md).</p>",
+  "creators": [
+    {
+      "name": "Pang, Peter",
+      "affiliation": "Independent Researcher, Hong Kong",
+      "orcid": "0009-0006-5503-0604"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-sa-4.0",
+  "keywords": [
+    "false friends",
+    "homographs",
+    "Sino-Japanese",
+    "Sino-Korean",
+    "Chinese characters",
+    "spoken frequency",
+    "lexical coverage",
+    "kanji",
+    "hanja",
+    "LLM annotation"
+  ],
+  "language": "eng",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24893396",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24886482",
+      "relation": "references",
+      "resource_type": "dataset"
+    }
+  ]
+}

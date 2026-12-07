@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the preprint and this repository."
+title: "How much of spoken Japanese and Korean can a Chinese reader guess from the characters? Homograph meanings weighted by speech (code and data)"
+type: dataset
+authors:
+  - family-names: Pang
+    given-names: Peter
+    affiliation: "Independent Researcher, Hong Kong"
+    orcid: "https://orcid.org/0009-0006-5503-0604"
+version: "1.0.0"
+date-released: "2026-12-07"
+repository-code: "https://github.com/chessy795/cjk-false-friends"
+license: CC-BY-SA-4.0
+keywords:
+  - "false friends"
+  - "homographs"
+  - "Sino-Japanese"
+  - "Sino-Korean"
+  - "Chinese characters"
+  - "spoken frequency"
+  - "lexical coverage"
+  - "kanji"
+  - "hanja"
+  - "LLM annotation"
+preferred-citation:
+  type: article
+  title: "How much of spoken Japanese and Korean can a Chinese reader guess from the characters? Homograph meanings weighted by speech"
+  authors:
+    - family-names: Pang
+      given-names: Peter
+      orcid: "https://orcid.org/0009-0006-5503-0604"
+  year: 2026
+  status: preprint
