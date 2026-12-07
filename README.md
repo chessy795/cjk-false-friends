@@ -4,7 +4,7 @@ Code and derived data for the preprint *How much of spoken Japanese and Korean c
 
 **Links**
 - Preprint (PsyArXiv): DOI to be added
-- Archived release (Zenodo): DOI to be added
+- Archived release (Zenodo): https://doi.org/10.5281/zenodo.24922265
 - Hugging Face dataset: https://huggingface.co/datasets/chessy795/cjk-false-friends
 - Author: Peter Pang, Independent Researcher, Hong Kong, ORCID [0009-0006-5503-0604](https://orcid.org/0009-0006-5503-0604)
 

@@ -9,6 +9,7 @@ authors:
     orcid: "https://orcid.org/0009-0006-5503-0604"
 version: "1.0.0"
 date-released: "2026-12-07"
+doi: 10.5281/zenodo.24922265
 repository-code: "https://github.com/chessy795/cjk-false-friends"
 license: CC-BY-SA-4.0
 keywords:
